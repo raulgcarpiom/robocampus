@@ -1,7 +1,7 @@
 {
  "name": "Racer RC-01",
  "shortDescription": "Racer RC-01",
- "longDescription": "<p>Racer RC-01, monoplaza de dos ruedas de 5,6 cm y rueda loca, sin sensores, con morro y alerones; el agarre de las ruedas está ajustado para que vaya recto también a 60 %. La línea crema marca el eje de las ruedas, que debe quedar dentro de cada banda.</p><p>© RoboCampus · Contenido educativo</p>",
+ "longDescription": "<p>Racer RC-01, monoplaza de dos ruedas de 5,6 cm y rueda loca, sin sensores, con morro y alerones; el agarre de las ruedas está ajustado para que vaya recto también a 50 %. La línea crema marca el eje de las ruedas, que se lee en la regla.</p><p>© RoboCampus · Contenido educativo</p>",
  "longerDescription": "<h3>#robot-dimensions#</h3><ul><li>#robot-wheelDiameter#: 5.6 cm</li><li>#robot-wheelSpacing#: 14.2 cm</li></ul><h3>#robot-actuators#</h3><ul><li>#robot-port# A : rueda izquierda</li><li>#robot-port# B : rueda derecha</li></ul><h3>#robot-sensors#</h3><ul></ul>",
  "thumbnail": "",
  "bodyHeight": 4,
